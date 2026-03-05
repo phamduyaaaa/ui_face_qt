@@ -1,0 +1,9 @@
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/ui_mat_cuoi.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/install.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/install/local.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/install/strip.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/ui_mat_cuoi_autogen_timestamp_deps.dir
+/home/ducduy/ui_mat_cuoi/build/Desktop-Debug/CMakeFiles/ui_mat_cuoi_autogen.dir
